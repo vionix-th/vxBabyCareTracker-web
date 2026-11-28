@@ -1,0 +1,1 @@
+import{i as e}from"./i18n-Bay5V4MJ.js";var t=e();function n({children:e,className:n=``,columns:r,variant:i}){return(0,t.jsx)(`dl`,{className:`metric-tiles ${n}`.trim(),"data-columns":r,"data-variant":i,children:e})}function r({label:e,value:n}){return(0,t.jsxs)(`div`,{children:[(0,t.jsx)(`dt`,{children:e}),(0,t.jsx)(`dd`,{children:n})]})}export{n,r as t};
